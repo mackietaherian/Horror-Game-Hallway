@@ -1,0 +1,7 @@
+.dub/
+.DS_Store
+prog
+prog.exe
+mixin.txt
+*.o
+*.obj

@@ -1,0 +1,27 @@
+{
+	"authors": [
+		"Mackie Taherian",
+		"Michael Shah (course framework)"
+	],
+	"copyright": "Copyright © 2025, Mackie Taherian. Course framework copyright Michael Shah.",
+	"dependencies": {
+		"bindbc-opengl": "~>1.1.1",
+		"bindbc-sdl": "~>1.5.1"
+	},
+    "versions":[
+        "GL_41",
+        "SDL_2"
+    ],
+	"dflags":["-mixin=mixin.txt"],
+    "stringImportPaths":["."],
+    "libs-osx": [
+        "SDL2"
+    ],
+    "lflags-osx": [
+        "-rpath", "@executable_path/.",
+        "-L/usr/local/lib"
+    ],
+	"description": "Horror Game Hallway: a real-time 3D scene in D and OpenGL.",
+	"license": "proprietary",
+	"name": "prog"
+}
